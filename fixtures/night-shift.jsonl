@@ -1,0 +1,14 @@
+{"stream":"night-shift","seq":1,"at":"2026-11-26T00:00:00+05:30","zone":"main gate","altitude_m":18,"battery_pct":84,"caption":"Person waiting beside the main gate."}
+{"stream":"night-shift","seq":2,"at":"2026-11-26T00:00:30+05:30","zone":"main gate","altitude_m":18,"battery_pct":83,"caption":"Person near the gate intercom."}
+{"stream":"night-shift","seq":3,"at":"2026-11-26T00:01:00+05:30","zone":"main gate","altitude_m":18,"battery_pct":82,"caption":"Person still at the intercom."}
+{"stream":"night-shift","seq":4,"at":"2026-11-26T00:01:30+05:30","zone":"main gate","altitude_m":18,"battery_pct":81,"caption":"Person remains visible."}
+{"stream":"night-shift","seq":5,"at":"2026-11-26T00:02:00+05:30","zone":"main gate","altitude_m":18,"battery_pct":80,"caption":"Gate is clear. No person visible."}
+{"stream":"night-shift","seq":6,"at":"2026-11-26T12:00:00+05:30","zone":"garage","altitude_m":18,"battery_pct":77,"caption":"Empty garage approach."}
+{"stream":"night-shift","seq":7,"at":"2026-11-26T12:00:15+05:30","zone":"garage","altitude_m":18,"battery_pct":77,"caption":"Blue Ford F-150 pickup on the garage approach."}
+{"stream":"night-shift","seq":8,"at":"2026-11-26T12:00:30+05:30","zone":"garage","altitude_m":18,"battery_pct":76,"caption":"Blue Ford F-150 parked outside."}
+{"stream":"night-shift","seq":9,"at":"2026-11-26T12:00:45+05:30","zone":"garage","altitude_m":18,"battery_pct":76,"caption":"Garage approach clear."}
+{"stream":"night-shift","seq":10,"at":"2026-11-26T15:10:00+05:30","zone":"garage","altitude_m":18,"battery_pct":48,"caption":"No truck visible."}
+{"stream":"night-shift","seq":11,"at":"2026-11-26T15:10:15+05:30","zone":"garage","altitude_m":18,"battery_pct":48,"caption":"Blue Ford F-150 enters the garage approach."}
+{"stream":"night-shift","seq":12,"at":"2026-11-26T15:10:30+05:30","zone":"garage","altitude_m":18,"battery_pct":47,"caption":"Blue Ford F-150 in view."}
+{"stream":"night-shift","seq":13,"at":"2026-11-26T18:06:00+05:30","zone":"dock","altitude_m":3,"battery_pct":15,"caption":"Dock apron clear."}
+{"stream":"night-shift","seq":14,"at":"2026-11-26T18:06:15+05:30","zone":"dock","altitude_m":3,"battery_pct":14,"caption":"No person or truck visible."}

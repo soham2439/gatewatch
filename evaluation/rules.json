@@ -1,0 +1,83 @@
+{
+  "cases": [
+    {
+      "case": "brief passerby",
+      "expected": false,
+      "instant_baseline": [
+        1
+      ],
+      "temporal": []
+    },
+    {
+      "case": "sustained presence",
+      "expected": true,
+      "instant_baseline": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "temporal": [
+        3
+      ]
+    },
+    {
+      "case": "coverage break",
+      "expected": false,
+      "instant_baseline": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "temporal": []
+    },
+    {
+      "case": "obscured midpoint",
+      "expected": false,
+      "instant_baseline": [
+        1,
+        3
+      ],
+      "temporal": []
+    },
+    {
+      "case": "daytime visitor",
+      "expected": false,
+      "instant_baseline": [],
+      "temporal": []
+    },
+    {
+      "case": "crosses midnight",
+      "expected": true,
+      "instant_baseline": [
+        1,
+        2,
+        3
+      ],
+      "temporal": [
+        3
+      ]
+    },
+    {
+      "case": "empty site",
+      "expected": false,
+      "instant_baseline": [],
+      "temporal": []
+    }
+  ],
+  "metrics": {
+    "instant_baseline": {
+      "tp": 2,
+      "fp": 3,
+      "fn": 0,
+      "emissions": 14
+    },
+    "temporal": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "emissions": 2
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{"stream":"visual-check","seq":1,"at":"2026-11-26T00:00:00+05:30","zone":"garage","altitude_m":14,"battery_pct":90}
+{"stream":"visual-check","seq":2,"at":"2026-11-26T00:00:30+05:30","zone":"garage","altitude_m":14,"battery_pct":89}
+{"stream":"visual-check","seq":3,"at":"2026-11-26T00:01:00+05:30","zone":"garage","altitude_m":14,"battery_pct":88}
+{"stream":"visual-check","seq":4,"at":"2026-11-26T00:01:30+05:30","zone":"garage","altitude_m":14,"battery_pct":87}
+{"stream":"visual-check","seq":5,"at":"2026-11-26T00:02:00+05:30","zone":"main gate","altitude_m":14,"battery_pct":86}
+{"stream":"visual-check","seq":6,"at":"2026-11-26T00:02:30+05:30","zone":"main gate","altitude_m":14,"battery_pct":85}
+{"stream":"visual-check","seq":7,"at":"2026-11-26T00:03:00+05:30","zone":"main gate","altitude_m":14,"battery_pct":84}
+{"stream":"visual-check","seq":8,"at":"2026-11-26T00:03:30+05:30","zone":"main gate","altitude_m":14,"battery_pct":83}
+{"stream":"visual-check","seq":9,"at":"2026-11-26T00:04:00+05:30","zone":"main gate","altitude_m":14,"battery_pct":82}
+{"stream":"visual-check","seq":10,"at":"2026-11-26T00:04:30+05:30","zone":"main gate","altitude_m":14,"battery_pct":81}

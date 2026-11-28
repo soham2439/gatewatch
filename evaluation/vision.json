@@ -1,0 +1,146 @@
+{
+  "frames": [
+    {
+      "seq": 1,
+      "video_s": 0.0,
+      "at": "2026-11-26T00:00:00+05:30",
+      "zone": "garage",
+      "altitude_m": 14,
+      "battery_pct": 90,
+      "expected": "clear",
+      "predicted": "clear",
+      "score": 0.9886,
+      "caption": "Open ground is visible.",
+      "correct": true
+    },
+    {
+      "seq": 2,
+      "video_s": 1.0,
+      "at": "2026-11-26T00:00:30+05:30",
+      "zone": "garage",
+      "altitude_m": 14,
+      "battery_pct": 89,
+      "expected": "truck",
+      "predicted": "truck",
+      "score": 1.0,
+      "caption": "A pickup truck is visible.",
+      "correct": true
+    },
+    {
+      "seq": 3,
+      "video_s": 2.0,
+      "at": "2026-11-26T00:01:00+05:30",
+      "zone": "garage",
+      "altitude_m": 14,
+      "battery_pct": 88,
+      "expected": "truck",
+      "predicted": "truck",
+      "score": 0.9999,
+      "caption": "A pickup truck is visible.",
+      "correct": true
+    },
+    {
+      "seq": 4,
+      "video_s": 3.0,
+      "at": "2026-11-26T00:01:30+05:30",
+      "zone": "garage",
+      "altitude_m": 14,
+      "battery_pct": 87,
+      "expected": "clear",
+      "predicted": "clear",
+      "score": 0.9875,
+      "caption": "Open ground is visible.",
+      "correct": true
+    },
+    {
+      "seq": 5,
+      "video_s": 4.0,
+      "at": "2026-11-26T00:02:00+05:30",
+      "zone": "main gate",
+      "altitude_m": 14,
+      "battery_pct": 86,
+      "expected": "person",
+      "predicted": "person",
+      "score": 0.9978,
+      "caption": "A person is visible.",
+      "correct": true
+    },
+    {
+      "seq": 6,
+      "video_s": 5.0,
+      "at": "2026-11-26T00:02:30+05:30",
+      "zone": "main gate",
+      "altitude_m": 14,
+      "battery_pct": 85,
+      "expected": "person",
+      "predicted": "person",
+      "score": 0.9976,
+      "caption": "A person is visible.",
+      "correct": true
+    },
+    {
+      "seq": 7,
+      "video_s": 6.0,
+      "at": "2026-11-26T00:03:00+05:30",
+      "zone": "main gate",
+      "altitude_m": 14,
+      "battery_pct": 84,
+      "expected": "person",
+      "predicted": "person",
+      "score": 0.9985,
+      "caption": "A person is visible.",
+      "correct": true
+    },
+    {
+      "seq": 8,
+      "video_s": 7.0,
+      "at": "2026-11-26T00:03:30+05:30",
+      "zone": "main gate",
+      "altitude_m": 14,
+      "battery_pct": 83,
+      "expected": "person",
+      "predicted": "person",
+      "score": 0.9982,
+      "caption": "A person is visible.",
+      "correct": true
+    },
+    {
+      "seq": 9,
+      "video_s": 8.0,
+      "at": "2026-11-26T00:04:00+05:30",
+      "zone": "main gate",
+      "altitude_m": 14,
+      "battery_pct": 82,
+      "expected": "unknown",
+      "predicted": "unknown",
+      "score": null,
+      "caption": "Insufficient image detail for a caption.",
+      "correct": true
+    },
+    {
+      "seq": 10,
+      "video_s": 9.0,
+      "at": "2026-11-26T00:04:30+05:30",
+      "zone": "main gate",
+      "altitude_m": 14,
+      "battery_pct": 81,
+      "expected": "unknown",
+      "predicted": "person",
+      "score": 0.9714,
+      "caption": "A person is visible.",
+      "correct": false
+    }
+  ],
+  "matched": 9,
+  "total": 10,
+  "wall_seconds_including_load": 10.56,
+  "alerts": [
+    {
+      "rule": "gate_dwell",
+      "start_seq": 5,
+      "seq": 7,
+      "detail": "Person observed at main gate across 60 seconds.",
+      "action": "Review the referenced frames and verify gate activity."
+    }
+  ]
+}

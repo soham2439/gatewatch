@@ -1,0 +1,26 @@
+{
+  "python": "3.12.7",
+  "os": "Windows",
+  "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "sqlite": "3.45.3",
+  "trials": [
+    {
+      "frames": 1000,
+      "seconds": 0.643,
+      "frames_per_s": 1554.6,
+      "write_p50_ms": 0.595,
+      "write_p95_ms": 0.891,
+      "query_p95_ms": 0.197,
+      "disk_mib": 0.48
+    },
+    {
+      "frames": 10000,
+      "seconds": 5.882,
+      "frames_per_s": 1700.0,
+      "write_p50_ms": 0.529,
+      "write_p95_ms": 0.889,
+      "query_p95_ms": 0.241,
+      "disk_mib": 4.27
+    }
+  ]
+}
