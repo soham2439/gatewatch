@@ -2,7 +2,17 @@
 
 A docked-drone security analyst for a single property. A property owner can review the few events that need attention, see the frames behind each alert, and distinguish several sightings of a vehicle from several arrivals.
 
-**Start with the [offline patrol review](docs/patrol-review.html)** (download and open locally). It contains the decoded-video results, a filterable frame log, the analyst's answers and measured evaluation results. The [engineering report](output/pdf/gatewatch-report.pdf) explains the experiments. The [screen recording](demo/gatewatch-demo.mp4) follows the same evidence, with [timed narration notes](demo/narration.md).
+**[Watch the narrated walkthrough](demo/gatewatch-demo.mp4)** (1 min 38 sec). The video follows the model from its first caption through a gate alert, two matching truck arrivals and a 10,000-frame load test.
+
+| Time | In the demo |
+| --- | --- |
+| 0:00 | Video frames, captions and telemetry |
+| 0:23 | Gate alert and an unfamiliar image |
+| 0:40 | Four truck sightings, two arrivals |
+| 0:58 | Analyst summary and evidence |
+| 1:12 | Alert-policy comparison and throughput |
+
+Download the [offline patrol review](docs/patrol-review.html) and open it locally to inspect individual frames, filter the log and explore the analyst's answers. The [engineering report](output/pdf/gatewatch-report.pdf) explains the design choices, experiments and limitations.
 
 ## Feature contract
 
